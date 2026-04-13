@@ -1,0 +1,23 @@
+.busqueda{
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background: rgb(204, 253, 185);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 2%;
+}
+.busqueda button{
+    padding: 2px;
+    background: rgb(255, 161, 161);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 2%;
+}
+.busqueda input{
+    padding: 2px;
+    background: rgb(161, 252, 255);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 2%;
+}
