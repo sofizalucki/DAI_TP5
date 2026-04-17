@@ -1,4 +1,4 @@
-.busqueda{
+/*.busqueda{
     max-width: 1000px;
     margin: auto;
     padding: 20px;
@@ -20,4 +20,44 @@
     border-radius: 12px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     margin-top: 2%;
+} */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffabb;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.busqueda {
+    background-color: rgb(250, 207, 244);
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.busqueda input {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.busqueda button {
+    padding: 8px 15px;
+    background-color: #b4f4ff;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+.busqueda img{
+    padding: 8px 8px;
+    width: 95%;
+}
+
+button:hover {
+    background-color: #c9ffcc;
 }
